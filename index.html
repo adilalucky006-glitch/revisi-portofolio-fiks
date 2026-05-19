@@ -1,0 +1,1092 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Portfolio Adilla</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-[#0f2345] text-white font-sans">
+
+<!-- NAVBAR -->
+<nav id="navbar"
+class="fixed top-4 left-1/2 -translate-x-1/2
+w-[92%] md:w-[85%] lg:w-[78%]
+bg-[#1c2f5a]/80 backdrop-blur-md
+rounded-2xl border border-white/10
+px-8 py-4
+flex justify-between items-center
+transition-all duration-500 z-50 shadow-xl">
+
+  <!-- LOGO -->
+  <h1 class="font-bold text-lg tracking-wide">
+    Adilla Lucky
+  </h1>
+
+  <!-- MENU DESKTOP -->
+  <ul class="hidden md:flex items-center gap-8 text-sm font-medium">
+
+    <li>
+      <a href="index.html" class="hover:text-blue-400 transition">
+        Home
+      </a>
+    </li>
+
+    <li>
+      <a href="about.html" class="hover:text-blue-400 transition">
+        About
+      </a>
+    </li>
+
+    <li>
+      <a href="services.html" class="hover:text-blue-400 transition">
+        Services
+      </a>
+    </li>
+
+    <li>
+      <a href="projek.html" class="hover:text-blue-400 transition">
+        Proyek
+      </a>
+    </li>
+
+    <li>
+      <a href="skil.html" class="hover:text-blue-400 transition">
+        Skill
+      </a>
+    </li>
+
+    <li>
+      <a href="contac.html" class="hover:text-blue-400 transition">
+        Contact
+      </a>
+    </li>
+
+  </ul>
+
+  <!-- RIGHT -->
+  <div class="flex items-center gap-4">
+
+    <a href="contac.html"
+    class="hidden md:inline-block bg-gradient-to-r from-blue-500 to-purple-500
+    px-5 py-2.5 rounded-xl text-sm font-medium
+    hover:scale-105 transition duration-300">
+
+      Let's Talk →
+
+    </a>
+
+    <button id="menuBtn"
+    class="md:hidden text-2xl">
+      ☰
+    </button>
+
+  </div>
+
+  <!-- MOBILE MENU -->
+  <div id="mobileMenu"
+  class="hidden absolute top-full right-0 mt-4
+  w-52 bg-[#1c2f5a]
+  border border-white/10
+  rounded-2xl p-5
+  flex flex-col gap-4 shadow-2xl">
+
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="projek.html">Proyek</a>
+    <a href="skil.html">Skill</a>
+    <a href="contac.html">Contact</a>
+
+  </div>
+
+</nav>
+
+<!-- HERO (SUDAH RAPAT) -->
+<section class="max-w-7xl mx-auto grid md:grid-cols-2 gap-20 items-center px-10 pt-40 pb-14">
+
+  <!-- KIRI -->
+  <div class="flex justify-center md:justify-start">
+    <div class="max-w-xl">
+      
+      <span class="bg-gray-600 px-4 py-1 rounded-full text-sm">
+        HELLO, I'M
+      </span>
+
+      <h1 class="text-5xl font-bold mt-4 leading-tight">
+        Adilla <span class="text-blue-400">Lucky</span>
+      </h1>
+
+      <h2 class="mt-4 text-lg font-semibold">
+        SOFTWARE ENGINEERING STUDENT
+      </h2>
+
+      <p class="mt-3 text-gray-300">
+        Web Developer • UI/UX Designer
+      </p>
+
+      <p class="mt-4 text-gray-400">
+        Saya siswa RPL yang tertarik pada Web Development dan UI/UX Design.
+      </p>
+
+      <div class="mt-6 flex gap-4">
+        
+        <a href="projek.html">
+          <button class="bg-gradient-to-r from-blue-500 to-purple-500 px-6 py-3 rounded-lg">
+            View My Work →
+          </button>
+        </a>
+
+        <a href="contac.html">
+          <button class="border border-gray-400 px-6 py-3 rounded-lg">
+            Contact Me
+          </button>
+        </a>
+
+      </div>
+
+    </div>
+  </div>
+
+  
+ <!-- KANAN -->
+<div class="flex justify-center">
+
+  <div class="scene relative md:translate-x-32">
+
+    <div class="glow"></div>
+
+    <div class="rotate">
+      <div class="float">
+
+        <div>
+          <div class="screen bg-black w-64 h-40 rounded-t-xl overflow-hidden shadow-2xl">
+            <img 
+              src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop"
+              class="w-full h-full object-cover"
+            >
+          </div>
+
+          <div class="bg-gray-300 w-72 h-6 rounded-b-xl shadow-xl"></div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+</section>
+<!-- ABOUT -->
+<section class="py-16 px-6">
+<div class="max-w-5xl mx-auto">
+
+<p class="text-sm text-gray-400 mb-6">FIND ME ON</p>
+
+<div class="border border-gray-400/30 rounded-2xl p-8 bg-[#1c2f5a]/50 backdrop-blur-md">
+
+<div class="grid md:grid-cols-3 gap-8 items-center">
+
+<div class="flex justify-center">
+<div class="w-40 h-40 rounded-full border-4 border-blue-400 p-1">
+<img src="asset/foto.png"
+class="w-full h-full rounded-full object-cover">
+</div>
+</div>
+
+<div class="md:col-span-2">
+  <p class="text-blue-300 text-sm font-semibold">ABOUT ME</p>
+
+  <h2 class="text-2xl font-semibold mt-4 mb-4">Hi, I'm Adilla</h2>
+
+  <!-- SHORT -->
+  <p class="text-gray-400">
+    I am a student who is learning web development and improving my skills step by step.
+  </p>
+
+  <!-- FULL TEXT -->
+  <div id="fullText" class="hidden space-y-5 mt-5">
+
+    <p class="text-gray-400">
+      My name is Adilla Lucky Agustina. I am 16 years old. I was born in Kabupaten Semarang, Kecamatan Tengaran, on August 17th, 2009. I live in Desa Duren, Dusun Babadan RT 20 RW 04. I am a student in PPLG (Software Engineering) major, where I learned about web development.
+    </p>
+
+    <p class="text-gray-400">
+      At the beginning, I did not understand anything about making a website. I felt confused when I saw codes like HTML, CSS, and JavaScript. However, I kept learning step by step. I started from simple things like creating basic layouts and adding text and images.
+    </p>
+
+    <p class="text-gray-400">
+      When I tried to make a more interactive website, I faced several problems. One of the difficulties was creating a moving navbar. Sometimes it did not work properly on mobile devices, and the buttons could not be clicked. Another challenge was making a laptop animation that could move smoothly. The animation often looked broken or did not run as expecting.
+    </p>
+
+    <p class="text-gray-400">
+      To solve these problems, I searched for solutions on the internet and learned from examples. I improved my understanding of CSS and JavaScript. For the navbar, I learned how to fix responsiveness and touch interaction on mobile devices. For the animation, I practiced using keyframes and transitions correctly. I also tried to simplify my code so it became easier to manage.
+    </p>
+
+    <p class="text-gray-400">
+      From this experience, I learned that making a website is not easy, but it is very interesting. Even though I faced many challenges, I did not give up. Now, I can create a website quite well compared to before. I feel proud of myself because I have improved my skills step by step. This experience motivates me to keep learning and become better in web development.
+    </p>
+
+  </div>
+
+  <!-- BUTTON -->
+  <button
+    id="readBtn"
+    onclick="toggleText()"
+    class="mt-6 px-5 py-2 bg-blue-500 hover:bg-blue-600 rounded-lg transition duration-300"
+  >
+    Read More
+  </button>
+
+  <!-- INFO CARD -->
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-10">
+
+    <div class="border rounded-xl p-3 flex items-center gap-3">
+      <div class="bg-blue-500 w-10 h-10 flex items-center justify-center rounded-full">
+        <i data-lucide="users"></i>
+      </div>
+      <div>
+        <p class="text-xs text-gray-400">Kelas</p>
+        <p class="text-sm font-semibold">X PPLG 2</p>
+      </div>
+    </div>
+
+    <div class="border rounded-xl p-3 flex items-center gap-3">
+      <div class="bg-blue-500 w-10 h-10 flex items-center justify-center rounded-full">
+        <i data-lucide="building"></i>
+      </div>
+      <div>
+        <p class="text-xs text-gray-400">Sekolah</p>
+        <p class="text-sm font-semibold">SMKN Tengaran</p>
+      </div>
+    </div>
+
+    <div class="border rounded-xl p-3 flex items-center gap-3">
+      <div class="bg-blue-500 w-10 h-10 flex items-center justify-center rounded-full">
+        <i data-lucide="calendar"></i>
+      </div>
+      <div>
+        <p class="text-xs text-gray-400">Umur</p>
+        <p class="text-sm font-semibold">16 Tahun</p>
+      </div>
+    </div>
+
+    <div class="border rounded-xl p-3 flex items-center gap-3">
+      <div class="bg-blue-500 w-10 h-10 flex items-center justify-center rounded-full">
+        <i data-lucide="user"></i>
+      </div>
+      <div>
+        <p class="text-xs text-gray-400">Nama</p>
+        <p class="text-sm font-semibold">Adilla Lucky</p>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+</div>
+</div>
+</div>
+</section>
+
+<!-- SERVICES -->
+<section class="relative py-20 overflow-hidden">
+
+  <!-- BACKGROUND -->
+  <div class="absolute top-0 left-0 w-72 h-72 bg-blue-500/20 blur-3xl rounded-full"></div>
+  <div class="absolute bottom-0 right-0 w-72 h-72 bg-indigo-500/20 blur-3xl rounded-full"></div>
+
+  <div class="max-w-6xl mx-auto px-6 relative z-10">
+
+    <!-- TITLE -->
+    <p class="text-blue-400 uppercase tracking-widest text-sm">Information</p>
+    <h2 class="text-4xl font-bold mt-2">School Website</h2>
+
+    <!-- CARDS -->
+    <div class="grid md:grid-cols-3 gap-6 mt-12">
+
+      <!-- CARD 1 -->
+      <div class="group bg-[#2a3b5f] p-5 rounded-2xl border border-white/10
+      transition-all duration-300 hover:-translate-y-2 hover:shadow-xl hover:shadow-blue-500/20">
+
+        <div class="flex items-start gap-4">
+
+          <!-- ICON -->
+          <div class="bg-[#3a4c70] p-4 rounded-xl">
+            <i data-lucide="globe"></i>
+          </div>
+
+          <!-- TEXT -->
+          <div>
+            <h3 class="text-xl font-semibold">Modern Website</h3>
+
+            <p class="text-gray-300 mt-2 text-sm leading-relaxed flex items-center gap-2">
+              A school website with a modern and attractive design.
+
+              <button onclick="openModal('web')"
+                class="text-blue-400 hover:text-white transition text-xl">
+                →
+              </button>
+            </p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="group bg-[#2a3b5f] p-5 rounded-2xl border border-white/10
+      transition-all duration-300 hover:-translate-y-2 hover:shadow-xl hover:shadow-indigo-500/20">
+
+        <div class="flex items-start gap-4">
+
+          <!-- ICON -->
+          <div class="bg-[#3a4c70] p-4 rounded-xl">
+            <i data-lucide="cpu"></i>
+          </div>
+
+          <!-- TEXT -->
+          <div>
+            <h3 class="text-xl font-semibold">Clean Interface</h3>
+
+            <p class="text-gray-300 mt-2 text-sm leading-relaxed flex items-center gap-2">
+              A clean, user-friendly, and easy-to-use website interface.
+
+              <button onclick="openModal('ui')"
+                class="text-blue-400 hover:text-white transition text-xl">
+                →
+              </button>
+            </p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="group bg-[#2a3b5f] p-5 rounded-2xl border border-white/10
+      transition-all duration-300 hover:-translate-y-2 hover:shadow-xl hover:shadow-purple-500/20">
+
+        <div class="flex items-start gap-4">
+
+          <!-- ICON -->
+          <div class="bg-[#3a4c70] p-4 rounded-xl">
+            <i data-lucide="code"></i>
+          </div>
+
+          <!-- TEXT -->
+          <div>
+            <h3 class="text-xl font-semibold">Fast Performance</h3>
+
+            <p class="text-gray-300 mt-2 text-sm leading-relaxed flex items-center gap-2">
+              Fast, responsive, and accessible across all devices.
+     <button onclick="openModal('dev')"
+                class="text-blue-400 hover:text-white transition text-xl">
+                →
+              </button>
+            </p>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- MODAL -->
+<div id="modal"
+class="fixed inset-0 bg-black/60 opacity-0 pointer-events-none transition-all duration-300 flex items-center justify-center z-50">
+
+  <div id="modalBox"
+  class="bg-[#2a3b5f] p-6 rounded-xl max-w-md w-full transform scale-90 opacity-0 transition-all duration-300 relative">
+
+    <h3 id="modalTitle" class="text-2xl font-bold"></h3>
+    <p id="modalText" class="mt-4 text-gray-300"></p>
+
+    <!-- BUTTON -->
+    <a id="hireBtn"
+      href="https://share.google/4cj4mL08gYj78CBfn"
+      target="_blank"
+      class="mt-6 inline-block bg-blue-500 px-5 py-2 rounded-lg hover:bg-blue-600 transition">
+      Visit Website
+    </a>
+
+    <!-- CLOSE -->
+    <button onclick="closeModal()"
+      class="absolute top-3 right-3 text-gray-400 hover:text-white">
+      ✕
+    </button>
+
+  </div>
+</div>
+
+
+<!-- SKILLS -->
+<section class="bg-[#0f2345] py-16 px-6 text-white">
+
+  <div class="max-w-6xl mx-auto">
+
+    <!-- MAIN CARD -->
+    <div class="border border-white/10 rounded-[30px] bg-[#1c2f5a] overflow-hidden relative">
+
+      <div class="grid lg:grid-cols-[1fr_2fr_250px]">
+
+        <!-- LEFT -->
+        <div class="p-10 flex flex-col justify-center">
+
+          <p class="text-cyan-300 font-semibold tracking-widest text-sm mb-4">
+            MY SKILLS
+          </p>
+
+          <h1 class="text-4xl font-bold leading-tight mb-6">
+            Skills & Expertise
+          </h1>
+
+          <p class="text-gray-300 leading-relaxed mb-8">
+            I'm constantly learning and improving
+            to stay up-to-date with the latest
+            technologies.
+          </p>
+
+          <button class="border border-white/20 rounded-full px-5 py-3 w-fit hover:bg-white hover:text-black duration-300">
+            + Always framing new things
+          </button>
+
+        </div>
+
+        <!-- SKILLS -->
+        <div class="p-10 space-y-8">
+
+          <!-- HTML -->
+          <div class="flex items-center gap-4">
+
+            <img
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+              class="w-10"
+            />
+
+            <div class="w-full">
+
+              <div class="flex justify-between mb-2 text-sm">
+                <span>HTML</span>
+                <span>90%</span>
+              </div>
+
+              <div class="h-3 bg-white/20 rounded-full overflow-hidden">
+
+                <div
+                  class="relative h-full rounded-full overflow-hidden bg-gradient-to-r from-blue-500 to-cyan-300"
+                  style="width:90%"
+                >
+
+                  <div class="absolute inset-0 stripes opacity-40"></div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <!-- CSS -->
+          <div class="flex items-center gap-4">
+
+            <img
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
+              class="w-10"
+            />
+
+            <div class="w-full">
+
+              <div class="flex justify-between mb-2 text-sm">
+                <span>CSS</span>
+                <span>85%</span>
+              </div>
+
+              <div class="h-3 bg-white/20 rounded-full overflow-hidden">
+
+                <div
+                  class="relative h-full rounded-full overflow-hidden bg-gradient-to-r from-blue-500 to-cyan-300"
+                  style="width:85%"
+                >
+
+                  <div class="absolute inset-0 stripes opacity-40"></div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <!-- BOOTSTRAP -->
+          <div class="flex items-center gap-4">
+
+            <img
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg"
+              class="w-10"
+            />
+
+            <div class="w-full">
+
+              <div class="flex justify-between mb-2 text-sm">
+                <span>Bootstrap</span>
+                <span>85%</span>
+              </div>
+
+              <div class="h-3 bg-white/20 rounded-full overflow-hidden">
+
+                <div
+                  class="relative h-full rounded-full overflow-hidden bg-gradient-to-r from-blue-500 to-cyan-300"
+                  style="width:85%"
+                >
+
+                  <div class="absolute inset-0 stripes opacity-40"></div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <!-- TAILWIND -->
+          <div class="flex items-center gap-4">
+
+            <img
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg"
+              class="w-10"
+            />
+
+            <div class="w-full">
+
+              <div class="flex justify-between mb-2 text-sm">
+                <span>Tailwind</span>
+                <span>80%</span>
+              </div>
+
+              <div class="h-3 bg-white/20 rounded-full overflow-hidden">
+
+                <div
+                  class="relative h-full rounded-full overflow-hidden bg-gradient-to-r from-blue-500 to-cyan-300"
+                  style="width:80%"
+                >
+
+                  <div class="absolute inset-0 stripes opacity-40"></div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <!-- JAVASCRIPT -->
+          <div class="flex items-center gap-4">
+
+            <img
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+              class="w-10"
+            />
+
+            <div class="w-full">
+
+              <div class="flex justify-between mb-2 text-sm">
+                <span>JavaScript</span>
+                <span>75%</span>
+              </div>
+
+              <div class="h-3 bg-white/20 rounded-full overflow-hidden">
+
+                <div
+                  class="relative h-full rounded-full overflow-hidden bg-gradient-to-r from-blue-500 to-cyan-300"
+                  style="width:75%"
+                >
+
+                  <div class="absolute inset-0 stripes opacity-40"></div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- RIGHT -->
+        <div
+          class="bg-gradient-to-b from-blue-600 to-purple-600 flex items-center justify-center text-center"
+          style="clip-path:polygon(20% 0,100% 0,100% 100%,0 100%)"
+        >
+
+          <div>
+
+            <h2 class="text-6xl font-bold mb-3">
+              +10
+            </h2>
+
+            <p class="text-lg">
+              Project Completed
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- RECENT WORK -->
+<section class="py-16 px-6 text-center text-white overflow-x-hidden">
+
+  <p class="text-xs tracking-[5px] text-blue-300 mb-3 uppercase">
+    My Prijeks
+  </p>
+
+  <h2 class="text-4xl md:text-5xl font-black mb-12 leading-tight">
+    Some Of My Recent Work
+  </h2>
+
+  <!-- SCROLL -->
+  <div id="scrollContainer"
+class="overflow-x-auto overflow-y-hidden max-w-[960px] mx-auto"
+style="scrollbar-width:none; -ms-overflow-style:none;">
+
+   <div id="scrollContent"
+class="flex gap-6 w-max">
+
+  <!-- CARD -->
+  <div class="w-[300px] flex-shrink-0
+  rounded-[24px] overflow-hidden
+  bg-white/10 backdrop-blur-md
+  border border-white/10
+  hover:-translate-y-2 transition duration-500">
+
+    <div class="overflow-hidden">
+      <img src="asset/limbah (2).jpeg"
+      class="w-full h-[170px] object-cover hover:scale-110 transition duration-700">
+    </div>
+
+    <div class="flex items-center justify-between px-5 py-4 bg-blue-600/70">
+
+      <span class="font-medium">
+        Limbah Plastik
+      </span>
+
+      <span class="text-xl">
+        <a href="https://safitririandhani-del.github.io/lusana.official.web/website.html">
+          →
+        </a>
+      </span>
+
+    </div>
+
+  </div>
+
+  <!-- CARD -->
+  <div class="w-[300px] flex-shrink-0
+  rounded-[24px] overflow-hidden
+  bg-white/10 backdrop-blur-md
+  border border-white/10
+  hover:-translate-y-2 transition duration-500">
+
+    <div class="overflow-hidden">
+      <img src="asset/scholl.jpeg"
+      class="w-full h-[170px] object-cover hover:scale-110 transition duration-700">
+    </div>
+
+    <div class="flex items-center justify-between px-5 py-4 bg-blue-600/70">
+
+      <span class="font-medium">
+        School
+      </span>
+
+      <span class="text-xl">
+        <a href="https://adilalucky006-glitch.github.io/tugas-_semester-2-web/">
+          →
+        </a>
+      </span>
+
+    </div>
+
+  </div>
+
+  <!-- CARD -->
+  <div class="w-[300px] flex-shrink-0
+  rounded-[24px] overflow-hidden
+  bg-white/10 backdrop-blur-md
+  border border-white/10
+  hover:-translate-y-2 transition duration-500">
+
+    <div class="overflow-hidden">
+      <img src="asset/envoren.jpeg"
+      class="w-full h-[170px] object-cover hover:scale-110 transition duration-700">
+    </div>
+
+    <div class="flex items-center justify-between px-5 py-4 bg-blue-600/70">
+
+      <span class="font-medium">
+        Environment
+      </span>
+
+      <span class="text-xl">
+        <a href="https://adilalucky006-glitch.github.io/environtmentt/">
+          →
+        </a>
+      </span>
+
+    </div>
+
+  </div>
+
+  <!-- CARD -->
+  <div class="w-[300px] flex-shrink-0
+  rounded-[24px] overflow-hidden
+  bg-white/10 backdrop-blur-md
+  border border-white/10
+  hover:-translate-y-2 transition duration-500">
+
+    <div class="overflow-hidden">
+      <img src="asset/beuty.jpeg"
+      class="w-full h-[170px] object-cover hover:scale-110 transition duration-700">
+    </div>
+
+    <div class="flex items-center justify-between px-5 py-4 bg-blue-600/70">
+
+      <span class="font-medium">
+        Beauty
+      </span>
+
+      <span class="text-xl">
+        <a href="https://adilalucky006-glitch.github.io/skincare/">
+          →
+        </a>
+      </span>
+
+    </div>
+
+  </div>
+
+  <!-- CARD -->
+  <div class="w-[300px] flex-shrink-0
+  rounded-[24px] overflow-hidden
+  bg-white/10 backdrop-blur-md
+  border border-white/10
+  hover:-translate-y-2 transition duration-500">
+
+    <div class="overflow-hidden">
+      <img src="asset/sneaker.jpeg"
+      class="w-full h-[170px] object-cover hover:scale-110 transition duration-700">
+    </div>
+
+    <div class="flex items-center justify-between px-5 py-4 bg-blue-600/70">
+
+      <span class="font-medium">
+        Sneaker
+      </span>
+
+      <span class="text-xl">
+        <a href="https://adilalucky006-glitch.github.io/seneaker/index.html">
+          →
+        </a>
+      </span>
+
+    </div>
+
+  </div>
+
+</div>
+
+  <!-- CUSTOM TRACK -->
+  <div class="mt-10 w-max mx-auto">
+
+   <div id="scrollTrack"
+class="relative w-[1560px] h-3 bg-blue-900 rounded-full overflow-hidden">
+      <!-- WHITE BAR -->
+      <div id="customScrollBar"
+      transition-all duration-200
+class="absolute top-0 left-0
+h-full w-52
+bg-white rounded-full
+cursor-grab
+shadow-lg">
+</div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<section class="min-h-screen flex items-center justify-center px-4 py-16">
+
+  <div class="w-full max-w-6xl mx-auto">
+
+    <div class="rounded-2xl border border-white/20 p-6 md:p-12
+    bg-gradient-to-br from-[#243A73] to-[#1b2f63]
+    shadow-[0_0_40px_rgba(0,0,0,0.4)]">
+
+      <div class="grid md:grid-cols-2 gap-10">
+
+        <!-- LEFT -->
+        <div class="text-white">
+
+          <p class="text-blue-300 text-sm tracking-widest mb-2">
+            LET'S WORK TOGETHER
+          </p>
+
+          <h2 class="text-3xl md:text-4xl font-bold mb-4">
+            Have a project in mind?
+          </h2>
+
+          <p class="text-white/70 mb-8 max-w-md">
+            i’m always open to discussing new projects, creative ideas, or opportunities.
+          </p>
+
+          <!-- CONTACT -->
+          <div class="space-y-5 text-white/90">
+
+            <!-- EMAIL -->
+<a href="https://mail.google.com/"
+target="_blank"
+class="flex items-center gap-4">
+
+  <div class="w-16 h-16 rounded-full bg-white/10 flex items-center justify-center">
+    <i data-lucide="mail"></i>
+  </div>
+
+  <div>
+    <p class="text-gray-300">Email</p>
+
+    <h3 class="text-white font-semibold">
+      adilalucky006@email.com
+    </h3>
+  </div>
+
+</a>
+
+              <!-- WHATSAPP -->
+<a href="https://wa.me/6285780104138"
+target="_blank"
+class="flex items-center gap-4">
+
+  <div class="w-16 h-16 rounded-full bg-white/10 flex items-center justify-center">
+    <i data-lucide="phone"></i>
+  </div>
+
+  <div>
+    <p class="text-gray-300">WhatsApp</p>
+
+    <h3 class="text-white font-semibold">
+      +62 857 8010 4138
+    </h3>
+  </div>
+
+</a>  
+
+              <!-- LOCATION -->
+<a 
+href="https://maps.google.com/?q=Indonesia"
+target="_blank"
+class="flex items-center gap-4"
+>
+
+  <!-- ICON -->
+  <div class="w-16 h-16 rounded-full bg-white/10 flex items-center justify-center flex-shrink-0">
+    <i data-lucide="map-pin"></i>
+  </div>
+
+  <!-- TEXT -->
+  <div>
+    <p class="text-gray-300">
+      Location
+    </p>
+
+    <h3 class="text-white font-semibold">
+      Indonesia
+    </h3>
+  </div>
+
+</a>
+</div>
+</div>
+
+        <!-- RIGHT -->
+        <form class="space-y-5">
+
+          <div class="flex flex-col md:flex-row gap-4">
+            <input type="text" placeholder="Your Name"
+              class="w-full px-4 py-3 rounded-xl bg-transparent border border-white/30 text-white
+              focus:outline-none focus:border-blue-400 transition">
+
+            <input type="email" placeholder="Your Email"
+              class="w-full px-4 py-3 rounded-xl bg-transparent border border-white/30 text-white
+              focus:outline-none focus:border-blue-400 transition">
+          </div>
+
+          <input type="text" placeholder="Subject"
+            class="w-full px-4 py-3 rounded-xl bg-transparent border border-white/30 text-white
+            focus:outline-none focus:border-blue-400 transition">
+
+          <textarea rows="4" placeholder="Your Message"
+            class="w-full px-4 py-3 rounded-xl bg-transparent border border-white/30 text-white
+            focus:outline-none focus:border-blue-400 transition"></textarea>
+
+          <button
+            class="w-full py-3 rounded-xl bg-gradient-to-r from-purple-500 to-blue-500 text-white font-semibold">
+            Send Message
+          </button>
+
+        </form>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ICON CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body class="bg-[#1f3470] flex items-end min-h-screen">
+
+<!-- FOOTER -->
+<footer class="w-full bg-[#0f2a66] px-6 md:px-16 py-4 text-white text-sm border-t border-white/10">
+
+  <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+
+    <!-- LEFT -->
+    <div class="text-white/80">
+      @2026 Adila Lucky. All rights reserved
+    </div>
+
+    <!-- CENTER -->
+    <div class="text-white/60">
+      Built with and passion
+    </div>
+
+    <!-- RIGHT ICON -->
+    <div class="flex items-center gap-5 text-lg">
+
+<!-- INSTAGRAM -->
+<a href="https://www.instagram.com/adlaluky?igsh=em1ubzdpMmk0NGpj"
+target="_blank"
+class="hover:text-pink-400 transition transform hover:scale-125">
+<i class="fa-brands fa-instagram"></i>
+</a>
+
+<!-- GITHUB -->
+<a href="https://github.com/adilalucky006-glitch/X-PPLG-2-booststrap"
+target="_blank"
+class="hover:text-gray-300 transition transform hover:scale-125">
+<i class="fa-brands fa-github"></i>
+</a>
+
+<!-- YOUTUBE -->
+<a href="https://youtube.com/@adilalucky-r1q?si=WPGrCCY5Xl7j9oW3"
+target="_blank"
+class="hover:text-red-500 transition transform hover:scale-125">
+<i class="fa-brands fa-youtube"></i>
+</a>
+
+<!-- PINTEREST -->
+<a href="https://pin.it/5waSJTdI6"
+target="_blank"
+class="hover:text-red-400 transition transform hover:scale-125">
+<i class="fa-brands fa-pinterest"></i>
+</a>
+
+</div>
+
+</div>
+
+</footer>
+
+
+<script src="script.js"></script>
+<script>
+const scrollContainer =
+document.getElementById("scrollContainer");
+
+const scrollTrack =
+document.getElementById("scrollTrack");
+
+const customScrollBar =
+document.getElementById("customScrollBar");
+
+let isDragging = false;
+
+/* KLIK GARIS PUTIH */
+customScrollBar.addEventListener("click", () => {
+  customScrollBar.classList.add("ring-4");
+  customScrollBar.classList.add("ring-white/40");
+});
+
+/* MULAI DRAG */
+customScrollBar.addEventListener("mousedown", () => {
+  isDragging = true;
+});
+
+/* STOP DRAG */
+document.addEventListener("mouseup", () => {
+  isDragging = false;
+});
+
+/* DRAG */
+document.addEventListener("mousemove", (e) => {
+
+  if (!isDragging) return;
+
+  const trackRect =
+  scrollTrack.getBoundingClientRect();
+
+  let position =
+  e.clientX - trackRect.left;
+
+  const maxMove =
+  scrollTrack.offsetWidth -
+  customScrollBar.offsetWidth;
+
+  if(position < 0) position = 0;
+  if(position > maxMove) position = maxMove;
+
+  customScrollBar.style.left =
+  position + "px";
+
+  const scrollPercent =
+  position / maxMove;
+
+  const maxScroll =
+  scrollContainer.scrollWidth -
+  scrollContainer.clientWidth;
+
+  scrollContainer.scrollLeft =
+  scrollPercent * maxScroll;
+
+});
+</script>
+</body>
+</html>

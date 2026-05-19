@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Me</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body class="bg-[#0f2345] text-white font-sans">
+
+<!-- NAVBAR -->
+<nav id="navbar"
+class="fixed top-5 left-1/2 -translate-x-1/2 w-[90%] md:w-[80%]
+bg-[#1c2f5a]/80 backdrop-blur-md rounded-xl
+px-6 py-4 flex justify-between items-center
+transition-all duration-500 z-50">
+
+  <h1 class="font-bold">Adilla Lucky</h1>
+
+  <ul class="hidden md:flex gap-6 text-sm">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="projek.html">Proyek</a></li>
+    <li><a href="skil.html">Skill</a></li>
+    <li><a href="contac.html">Contact</a></li>
+  </ul>
+
+  <div class="flex items-center gap-3">
+    <a href="contac.html" class="bg-blue-500 px-4 py-2 rounded-lg text-sm inline-block">
+      Let's Talk →
+    </a>
+
+    <button id="menuBtn" class="text-2xl">☰</button>
+  </div>
+
+  <div id="mobileMenu"
+  class="hidden absolute top-full right-0 mt-3 w-44 bg-[#1c2f5a]
+  rounded-xl p-4 flex flex-col gap-3 shadow-lg">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="projek.html">Proyek</a>
+    <a href="skil.html">Skill</a>
+    <a href="contac.html">Contact</a>
+  </div>
+
+</nav>
+
+<!-- BACKGROUND -->
+
+<div class="fixed top-0 left-0 w-full h-full -z-10">
+  <div class="absolute w-96 h-96 bg-blue-500 blur-[120px] opacity-20 top-10 left-10"></div>
+  <div class="absolute w-96 h-96 bg-purple-500 blur-[120px] opacity-20 bottom-10 right-10"></div>
+</div>
+
+<section class="max-w-6xl mx-auto px-6 py-24">
+
+<!-- TITLE -->
+
+<div class="text-center mb-20 luky">
+  <p class="text-blue-400 tracking-[0.3em] text-sm">ABOUT ME</p>
+  <h1 class="text-5xl font-bold mt-3">
+    My <span class="text-blue-400">Experience</span>
+  </h1>
+</div>
+
+<!-- PROFILE -->
+
+<div class="grid md:grid-cols-2 gap-12 items-center">
+
+<!-- IMAGE -->
+
+<div class="flex justify-center luky">
+  <div class="p-1 rounded-full bg-gradient-to-r from-blue-500 to-purple-500 luky-glow">
+    <img src="asset/foto.png"
+    class="w-64 h-64 rounded-full object-cover">
+  </div>
+</div>
+
+<!-- TEXT CARD -->
+
+<div class="luky relative p-[1px] rounded-2xl bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500">
+
+<div class="bg-[#020617]/90 backdrop-blur-xl p-8 rounded-2xl border border-white/10">
+
+<span class="text-xs px-3 py-1 bg-blue-500/20 text-blue-400 rounded-full">
+  Student Developer
+</span>
+
+<h2 class="text-2xl font-semibold mt-4 mb-4">Hi, I'm Adilla</h2>
+
+<!-- SHORT -->
+  <p class="text-gray-400">
+    I am a student who is learning web development and improving my skills step by step.
+  </p>
+
+  <!-- FULL TEXT -->
+  <div id="fullText" class="hidden space-y-5 mt-5">
+
+    <p class="text-gray-400">
+      My name is Adilla Lucky Agustina. I am 16 years old. I was born in Kabupaten Semarang, Kecamatan Tengaran, on August 17th, 2009. I live in Desa Duren, Dusun Babadan RT 20 RW 04. I am a student in PPLG (Software Engineering) major, where I learned about web development.
+    </p>
+
+    <p class="text-gray-400">
+      At the beginning, I did not understand anything about making a website. I felt confused when I saw codes like HTML, CSS, and JavaScript. However, I kept learning step by step. I started from simple things like creating basic layouts and adding text and images.
+    </p>
+
+    <p class="text-gray-400">
+      When I tried to make a more interactive website, I faced several problems. One of the difficulties was creating a moving navbar. Sometimes it did not work properly on mobile devices, and the buttons could not be clicked. Another challenge was making a laptop animation that could move smoothly. The animation often looked broken or did not run as expecting.
+    </p>
+
+    <p class="text-gray-400">
+      To solve these problems, I searched for solutions on the internet and learned from examples. I improved my understanding of CSS and JavaScript. For the navbar, I learned how to fix responsiveness and touch interaction on mobile devices. For the animation, I practiced using keyframes and transitions correctly. I also tried to simplify my code so it became easier to manage.
+    </p>
+
+    <p class="text-gray-400">
+      From this experience, I learned that making a website is not easy, but it is very interesting. Even though I faced many challenges, I did not give up. Now, I can create a website quite well compared to before. I feel proud of myself because I have improved my skills step by step. This experience motivates me to keep learning and become better in web development.
+    </p>
+
+  </div>
+
+<button onclick="toggleText()" id="btnText"
+class="mt-6 px-6 py-2 rounded-lg bg-gradient-to-r from-blue-500 to-purple-500 hover:scale-105 transition">
+Read More
+</button>
+
+</div>
+</div>
+
+</div>
+
+<!-- INFO -->
+
+<div class="grid md:grid-cols-4 gap-6 mt-20">
+
+<div class="luky bg-white/5 border border-white/10 p-6 rounded-xl text-center hover:scale-105 transition">
+<i class="fa-solid fa-user text-blue-400 text-2xl mb-2"></i>
+<p class="text-gray-400 text-sm">Name</p>
+<h3 class="font-semibold">Adilla Lucky</h3>
+</div>
+
+<div class="luky bg-white/5 border border-white/10 p-6 rounded-xl text-center hover:scale-105 transition">
+<i class="fa-solid fa-clock text-purple-400 text-2xl mb-2"></i>
+<p class="text-gray-400 text-sm">Age</p>
+<h3 class="font-semibold">16 Years Old</h3>
+</div>
+
+<div class="luky bg-white/5 border border-white/10 p-6 rounded-xl text-center hover:scale-105 transition">
+<i class="fa-solid fa-school text-pink-400 text-2xl mb-2"></i>
+<p class="text-gray-400 text-sm">School</p>
+<h3 class="font-semibold">SMKN Tengaran</h3>
+</div>
+
+<div class="luky bg-white/5 border border-white/10 p-6 rounded-xl text-center hover:scale-105 transition">
+<i class="fa-solid fa-location-dot text-cyan-400 text-2xl mb-2"></i>
+<p class="text-gray-400 text-sm">Location</p>
+<h3 class="font-semibold">Semarang</h3>
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="w-full bg-[#0f2a66] px-6 md:px-16 py-4 text-white text-sm border-t border-white/10">
+
+<div class="flex flex-col md:flex-row items-center justify-between gap-4">
+
+<div class="text-white/80">
+© 2026 Adilla Lucky
+</div>
+
+<div class="text-white/60">
+Built with passion
+</div>
+
+<div class="flex items-center gap-5 text-lg">
+
+<!-- INSTAGRAM -->
+<a href="https://www.instagram.com/adlaluky?igsh=em1ubzdpMmk0NGpj"
+target="_blank"
+class="hover:text-pink-400 transition transform hover:scale-125">
+<i class="fa-brands fa-instagram"></i>
+</a>
+
+<!-- GITHUB -->
+<a href="https://github.com/adilalucky006-glitch/X-PPLG-2-booststrap"
+target="_blank"
+class="hover:text-gray-300 transition transform hover:scale-125">
+<i class="fa-brands fa-github"></i>
+</a>
+
+<!-- YOUTUBE -->
+<a href="https://youtube.com/@adilalucky-r1q?si=WPGrCCY5Xl7j9oW3"
+target="_blank"
+class="hover:text-red-500 transition transform hover:scale-125">
+<i class="fa-brands fa-youtube"></i>
+</a>
+
+<!-- PINTEREST -->
+<a href="https://pin.it/5waSJTdI6"
+target="_blank"
+class="hover:text-red-400 transition transform hover:scale-125">
+<i class="fa-brands fa-pinterest"></i>
+</a>
+
+</div>
+
+</div>
+
+</footer>
+
+<script>
+
+function toggleText() {
+let shortText = document.getElementById("shortText");
+let fullText = document.getElementById("fullText");
+let btnText = document.getElementById("btnText");
+
+if (fullText.classList.contains("hidden")) {
+  fullText.classList.remove("hidden");
+  shortText.classList.add("hidden");
+  btnText.innerText = "Read Less";
+} else {
+  fullText.classList.add("hidden");
+  shortText.classList.remove("hidden");
+  btnText.innerText = "Read More";
+}
+}
+
+// MOBILE MENU
+const lukyBtn = document.getElementById("menuBtn");
+const lukyMenu = document.getElementById("mobileMenu");
+
+lukyBtn.onclick = () => {
+lukyMenu.classList.toggle("hidden");
+lukyBtn.textContent =
+lukyMenu.classList.contains("hidden") ? "☰" : "✖";
+};
+
+// ANIMATION
+const lukyObserver = new IntersectionObserver((entries)=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add("show");
+}
+});
+});
+
+document.querySelectorAll(".luky").forEach(el=>{
+lukyObserver.observe(el);
+});
+
+// NAVBAR
+const lukyNavbar = document.getElementById("navbar");
+
+window.addEventListener("scroll",()=>{
+if(window.scrollY>50){
+
+lukyNavbar.classList.add(
+"w-full",
+"top-0",
+"left-0",
+"rounded-none",
+"shadow-lg"
+);
+
+lukyNavbar.classList.remove(
+"w-[90%]",
+"md:w-[80%]",
+"top-5",
+"left-1/2",
+"-translate-x-1/2"
+);
+
+}else{
+
+lukyNavbar.classList.remove(
+"w-full",
+"top-0",
+"left-0",
+"rounded-none",
+"shadow-lg"
+);
+
+lukyNavbar.classList.add(
+"w-[90%]",
+"md:w-[80%]",
+"top-5",
+"left-1/2",
+"-translate-x-1/2"
+);
+
+}
+});
+</script>
+</body>
+</html>

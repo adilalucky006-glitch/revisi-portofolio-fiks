@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>Modern Skills</title>
+
+<!-- Tailwind -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!-- Font Awesome -->
+<link
+rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+/>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+
+<body class="bg-[#0f2345] text-white font-sans">
+
+<!-- NAVBAR -->
+<nav id="navbar"
+class="fixed top-5 left-1/2 -translate-x-1/2
+w-[90%] md:w-[80%]
+bg-[#1c2f5a]/80 backdrop-blur-md rounded-xl
+px-6 py-4 flex justify-between items-center
+transition-all duration-500 z-50">
+
+  <h1 class="font-bold">Adilla Lucky</h1>
+
+  <ul class="hidden md:flex gap-6 text-sm">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="projek.html">Proyek</a></li>
+    <li><a href="skil.html">Skill</a></li>
+    <li><a href="contac.html">Contact</a></li>
+  </ul>
+
+  <div class="flex items-center gap-3">
+    <a href="contac.html" class="bg-blue-500 px-4 py-2 rounded-lg text-sm inline-block">
+  Let's Talk →
+</a>
+    <button id="menuBtn" class="text-2xl">☰</button>
+  </div>
+
+  <div id="mobileMenu"
+  class="hidden absolute top-full right-0 mt-3 w-44 bg-[#1c2f5a]
+  rounded-xl p-4 flex flex-col gap-3 shadow-lg">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="projek.html">Proyek</a>
+    <a href="skil.html">Skill</a>
+    <a href="contac.html">Contact</a>
+  </div>
+
+</nav>
+<!-- SKILLS -->
+<section class="bg-[#0f2345] py-16 px-6 text-white">
+
+  <div class="max-w-6xl mx-auto">
+
+    <!-- MAIN CARD -->
+    <div class="border border-white/10 rounded-[30px] bg-[#1c2f5a] overflow-hidden relative">
+
+      <div class="grid lg:grid-cols-[1fr_2fr_250px]">
+
+        <!-- LEFT -->
+        <div class="p-10 flex flex-col justify-center">
+
+          <p class="text-cyan-300 font-semibold tracking-widest text-sm mb-4">
+            MY SKILLS
+          </p>
+
+          <h1 class="text-4xl font-bold leading-tight mb-6">
+            Skills & Expertise
+          </h1>
+
+          <p class="text-gray-300 leading-relaxed mb-8">
+            I'm constantly learning and improving
+            to stay up-to-date with the latest
+            technologies.
+          </p>
+
+          <button class="border border-white/20 rounded-full px-5 py-3 w-fit hover:bg-white hover:text-black duration-300">
+            + Always framing new things
+          </button>
+
+        </div>
+
+        <!-- SKILLS -->
+        <div class="p-10 space-y-8">
+
+          <!-- HTML -->
+          <div class="flex items-center gap-4">
+
+            <img
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+              class="w-10"
+            />
+
+            <div class="w-full">
+
+              <div class="flex justify-between mb-2 text-sm">
+                <span>HTML</span>
+                <span>90%</span>
+              </div>
+
+              <div class="h-3 bg-white/20 rounded-full overflow-hidden">
+
+                <div
+                  class="relative h-full rounded-full overflow-hidden bg-gradient-to-r from-blue-500 to-cyan-300"
+                  style="width:90%"
+                >
+
+                  <div class="absolute inset-0 stripes opacity-40"></div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <!-- CSS -->
+          <div class="flex items-center gap-4">
+
+            <img
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
+              class="w-10"
+            />
+
+            <div class="w-full">
+
+              <div class="flex justify-between mb-2 text-sm">
+                <span>CSS</span>
+                <span>85%</span>
+              </div>
+
+              <div class="h-3 bg-white/20 rounded-full overflow-hidden">
+
+                <div
+                  class="relative h-full rounded-full overflow-hidden bg-gradient-to-r from-blue-500 to-cyan-300"
+                  style="width:85%"
+                >
+
+                  <div class="absolute inset-0 stripes opacity-40"></div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <!-- BOOTSTRAP -->
+          <div class="flex items-center gap-4">
+
+            <img
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg"
+              class="w-10"
+            />
+
+            <div class="w-full">
+
+              <div class="flex justify-between mb-2 text-sm">
+                <span>Bootstrap</span>
+                <span>85%</span>
+              </div>
+
+              <div class="h-3 bg-white/20 rounded-full overflow-hidden">
+
+                <div
+                  class="relative h-full rounded-full overflow-hidden bg-gradient-to-r from-blue-500 to-cyan-300"
+                  style="width:85%"
+                >
+
+                  <div class="absolute inset-0 stripes opacity-40"></div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <!-- TAILWIND -->
+          <div class="flex items-center gap-4">
+
+            <img
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg"
+              class="w-10"
+            />
+
+            <div class="w-full">
+
+              <div class="flex justify-between mb-2 text-sm">
+                <span>Tailwind</span>
+                <span>80%</span>
+              </div>
+
+              <div class="h-3 bg-white/20 rounded-full overflow-hidden">
+
+                <div
+                  class="relative h-full rounded-full overflow-hidden bg-gradient-to-r from-blue-500 to-cyan-300"
+                  style="width:80%"
+                >
+
+                  <div class="absolute inset-0 stripes opacity-40"></div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <!-- JAVASCRIPT -->
+          <div class="flex items-center gap-4">
+
+            <img
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+              class="w-10"
+            />
+
+            <div class="w-full">
+
+              <div class="flex justify-between mb-2 text-sm">
+                <span>JavaScript</span>
+                <span>75%</span>
+              </div>
+
+              <div class="h-3 bg-white/20 rounded-full overflow-hidden">
+
+                <div
+                  class="relative h-full rounded-full overflow-hidden bg-gradient-to-r from-blue-500 to-cyan-300"
+                  style="width:75%"
+                >
+
+                  <div class="absolute inset-0 stripes opacity-40"></div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- RIGHT -->
+        <div
+          class="bg-gradient-to-b from-blue-600 to-purple-600 flex items-center justify-center text-center"
+          style="clip-path:polygon(20% 0,100% 0,100% 100%,0 100%)"
+        >
+
+          <div>
+
+            <h2 class="text-6xl font-bold mb-3">
+              +10
+            </h2>
+
+            <p class="text-lg">
+              Project Completed
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- EXTRA SECTION -->
+<div class="grid lg:grid-cols-2 gap-8 mt-10">
+
+<!-- TOOLS -->
+<div class="bg-[#152d63] border border-white/10 rounded-[30px] p-8">
+
+<div class="flex items-center gap-4 mb-8">
+
+<div class="w-14 h-14 rounded-2xl bg-cyan-500/20 flex items-center justify-center text-cyan-400 text-2xl">
+<i class="fa-solid fa-layer-group"></i>
+</div>
+
+<h2 class="text-3xl font-bold text-white">
+Tools I Use
+</h2>
+
+</div>
+
+<div class="grid grid-cols-2 md:grid-cols-3 gap-5">
+
+<div class="bg-[#1f3b78] rounded-2xl p-5 text-center hover:-translate-y-2 duration-300">
+<i class="fa-brands fa-figma text-pink-400 text-3xl mb-3"></i>
+<p>Figma</p>
+</div>
+
+<div class="bg-[#1f3b78] rounded-2xl p-5 text-center hover:-translate-y-2 duration-300">
+<i class="fa-brands fa-github text-3xl mb-3"></i>
+<p>GitHub</p>
+</div>
+
+<div class="bg-[#1f3b78] rounded-2xl p-5 text-center hover:-translate-y-2 duration-300">
+<i class="fa-solid fa-code text-cyan-400 text-3xl mb-3"></i>
+<p>VS Code</p>
+</div>
+
+<div class="bg-[#1f3b78] rounded-2xl p-5 text-center hover:-translate-y-2 duration-300">
+<i class="fa-brands fa-bootstrap text-purple-400 text-3xl mb-3"></i>
+<p>Bootstrap</p>
+</div>
+
+<div class="bg-[#1f3b78] rounded-2xl p-5 text-center hover:-translate-y-2 duration-300">
+<i class="fa-brands fa-css3-alt text-blue-400 text-3xl mb-3"></i>
+<p>Tailwind</p>
+</div>
+
+<div class="bg-[#1f3b78] rounded-2xl p-5 text-center hover:-translate-y-2 duration-300">
+<i class="fa-solid fa-pen-ruler text-yellow-300 text-3xl mb-3"></i>
+<p>Canva</p>
+</div>
+
+</div>
+
+</div>
+
+<!-- JOURNEY -->
+<div class="bg-[#152d63] border border-white/10 rounded-[30px] p-8">
+
+<div class="flex items-center gap-4 mb-8">
+
+<div class="w-14 h-14 rounded-2xl bg-purple-500/20 flex items-center justify-center text-purple-400 text-2xl">
+<i class="fa-solid fa-timeline"></i>
+</div>
+
+<h2 class="text-3xl font-bold text-white">
+My Journey
+</h2>
+
+</div>
+
+<div class="space-y-8">
+
+<div class="flex gap-4">
+
+<div class="w-4 h-4 rounded-full bg-cyan-400 mt-2"></div>
+
+<div>
+<h3 class="font-semibold text-xl mb-2">
+Started Learning HTML & CSS
+</h3>
+
+<p class="text-gray-400">
+Building responsive and modern websites.
+</p>
+</div>
+
+</div>
+
+<div class="flex gap-4">
+
+<div class="w-4 h-4 rounded-full bg-purple-400 mt-2"></div>
+
+<div>
+<h3 class="font-semibold text-xl mb-2">
+Created Portfolio Projects
+</h3>
+
+<p class="text-gray-400">
+Designing modern UI with animation effects.
+</p>
+</div>
+
+</div>
+
+<div class="flex gap-4">
+
+<div class="w-4 h-4 rounded-full bg-pink-400 mt-2"></div>
+
+<div>
+<h3 class="font-semibold text-xl mb-2">
+Exploring JavaScript
+</h3>
+
+<p class="text-gray-400">
+Learning dynamic frontend development.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- TECH STACK -->
+<div class="mt-10 bg-[#152d63] border border-white/10 rounded-[30px] py-6 overflow-hidden">
+
+<div class="tech-scroll gap-12 px-10 text-2xl text-white">
+
+<div class="flex items-center gap-3">
+<i class="fa-brands fa-html5 text-orange-500"></i>
+HTML5
+</div>
+
+<div class="flex items-center gap-3">
+<i class="fa-brands fa-css3-alt text-cyan-400"></i>
+CSS3
+</div>
+
+<div class="flex items-center gap-3">
+<i class="fa-brands fa-js text-yellow-300"></i>
+JavaScript
+</div>
+
+<div class="flex items-center gap-3">
+<i class="fa-brands fa-bootstrap text-purple-400"></i>
+Bootstrap
+</div>
+
+<div class="flex items-center gap-3">
+<i class="fa-brands fa-github"></i>
+GitHub
+</div>
+
+<!-- DUPLICATE -->
+<div class="flex items-center gap-3">
+<i class="fa-brands fa-html5 text-orange-500"></i>
+HTML5
+</div>
+
+<div class="flex items-center gap-3">
+<i class="fa-brands fa-css3-alt text-cyan-400"></i>
+CSS3
+</div>
+
+<div class="flex items-center gap-3">
+<i class="fa-brands fa-js text-yellow-300"></i>
+JavaScript
+</div>
+
+<div class="flex items-center gap-3">
+<i class="fa-brands fa-bootstrap text-purple-400"></i>
+Bootstrap
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<!-- FOOTER -->
+
+<footer class="w-full bg-[#0f2a66] px-6 md:px-16 py-4 text-white text-sm border-t border-white/10">
+
+<div class="flex flex-col md:flex-row items-center justify-between gap-4">
+
+<div class="text-white/80">
+© 2026 Adilla Lucky
+</div>
+
+<div class="text-white/60">
+Built with passion
+</div>
+
+<div class="flex items-center gap-5 text-lg">
+
+<!-- INSTAGRAM -->
+<a href="https://www.instagram.com/adlaluky?igsh=em1ubzdpMmk0NGpj"
+target="_blank"
+class="hover:text-pink-400 transition transform hover:scale-125">
+<i class="fa-brands fa-instagram"></i>
+</a>
+
+<!-- GITHUB -->
+<a href="https://github.com/adilalucky006-glitch/X-PPLG-2-booststrap"
+target="_blank"
+class="hover:text-gray-300 transition transform hover:scale-125">
+<i class="fa-brands fa-github"></i>
+</a>
+
+<!-- YOUTUBE -->
+<a href="https://youtube.com/@adilalucky-r1q?si=WPGrCCY5Xl7j9oW3"
+target="_blank"
+class="hover:text-red-500 transition transform hover:scale-125">
+<i class="fa-brands fa-youtube"></i>
+</a>
+
+<!-- PINTEREST -->
+<a href="https://pin.it/5waSJTdI6"
+target="_blank"
+class="hover:text-red-400 transition transform hover:scale-125">
+<i class="fa-brands fa-pinterest"></i>
+</a>
+
+</div>
+
+</div>
+
+</footer>
+<script>
+
+const navbar = document.getElementById("navbar");
+
+window.addEventListener("scroll", () => {
+
+  if (window.scrollY > 50) {
+
+    navbar.classList.remove("w-[90%]", "md:w-[80%]");
+    navbar.classList.add("w-full", "top-0", "rounded-none");
+
+  } else {
+
+    navbar.classList.remove("w-full", "top-0", "rounded-none");
+    navbar.classList.add("w-[90%]", "md:w-[80%]");
+
+  }
+
+});
+</script>
+
+<script src="script.js"></script>
+</body>
+</html>

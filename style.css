@@ -1,0 +1,145 @@
+.scene { perspective: 1200px; }
+
+.rotate {
+  animation: rotate 8s linear infinite;
+  animation-delay: .6s;
+  transform-style: preserve-3d;
+}
+@keyframes rotate {
+  to { transform: rotateY(360deg) rotateX(10deg); }
+}
+
+.float { animation: float 3s ease-in-out infinite; }
+@keyframes float { 50% { transform: translateY(-15px);} }
+
+.screen {
+  transform-origin: bottom;
+  transform: rotateX(180deg);
+  animation: openSnap .45s steps(2,end) forwards;
+}
+@keyframes openSnap {
+  0%,60% { transform: rotateX(180deg); }
+  100% { transform: rotateX(10deg); }
+}
+
+.glow {
+  position:absolute;
+  width:320px;height:320px;
+  background: radial-gradient(circle, rgba(0,255,255,.6), transparent);
+  filter: blur(70px);
+}
+
+/* GARIS MIRING */
+.stripes {
+  background-image: repeating-linear-gradient(
+    45deg,
+    rgba(0,0,0,0.3) 0px,
+    rgba(0,0,0,0.3) 8px,
+    transparent 8px,
+    transparent 16px
+  );
+  animation: moveStripes 1s linear infinite;
+}
+
+/* GERAK STRIPES */
+@keyframes moveStripes {
+  from { background-position: 0 0; }
+  to { background-position: 40px 0; }
+}
+#scrollContainer::-webkit-scrollbar{
+        display:none;
+      }
+
+.luky{
+opacity:0;
+transform:translateY(40px);
+transition:all .8s ease;
+}
+
+.luky.show{
+opacity:1;
+transform:translateY(0);
+}
+
+.luky-glow{
+box-shadow:0 0 40px rgba(59,130,246,.25);
+}
+
+ body{
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+    }
+
+*{
+      font-family:'Poppins',sans-serif;
+    }
+
+    body{
+      background:#071b45;
+      overflow-x:hidden;
+    }
+
+    .scrollbar-hide::-webkit-scrollbar{
+      display:none;
+    }
+
+    .scrollbar-hide{
+      -ms-overflow-style:none;
+      scrollbar-width:none;
+    }
+
+html { scroll-behavior: smooth; }
+
+/* Shine Effect */
+.skill-bar::before{
+content:'';
+position:absolute;
+top:0;
+left:-100%;
+width:100%;
+height:100%;
+background:linear-gradient(
+90deg,
+transparent,
+rgba(255,255,255,.35),
+transparent
+);
+animation:shine 3s linear infinite;
+}
+
+@keyframes shine{
+100%{
+left:100%;
+}
+}
+
+/* Moving Stripes */
+.stripes{
+background-image:repeating-linear-gradient(
+45deg,
+rgba(0,0,0,.2) 0px,
+rgba(0,0,0,.2) 8px,
+transparent 8px,
+transparent 16px
+);
+animation:move 1s linear infinite;
+}
+
+@keyframes move{
+100%{
+background-position:40px 0;
+}
+}
+
+/* Tech Scroll */
+.tech-scroll{
+display:flex;
+width:max-content;
+animation:scroll 25s linear infinite;
+}
+
+@keyframes scroll{
+100%{
+transform:translateX(-50%);
+}
+}
